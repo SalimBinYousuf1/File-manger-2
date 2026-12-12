@@ -1,0 +1,6 @@
+{
+  "name": "File Manager",
+  "description": "Fast, private Android file manager with smart search, storage analysis, Safe Folder encryption, and Trash recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

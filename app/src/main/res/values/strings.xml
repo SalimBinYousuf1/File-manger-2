@@ -1,0 +1,195 @@
+<resources>
+    <string name="app_name">File Manager</string>
+    <string name="app_tagline">Organize • Manage • Explore</string>
+    <string name="splash_footer_line1">Smarter File Management</string>
+    <string name="splash_footer_line2">for a Better Experience</string>
+    <string name="about_developer">Salim Bin Yousuf</string>
+    <string name="about_support_email">support@salimbinyousuf.dev</string>
+    <string name="about_privacy_url">https://example.com/filemanager/privacy</string>
+    <string name="about_terms_url">https://example.com/filemanager/terms</string>
+    <string name="about_help_url">https://example.com/filemanager/help</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_recent">Recent</string>
+    <string name="nav_me">Me</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="skip">Skip</string>
+    <string name="next_label">Next</string>
+    <string name="continue_label">Continue</string>
+    <string name="onboarding_p2_title">Find anything fast</string>
+    <string name="onboarding_p2_body">Search names, types and dates across every folder and drive.</string>
+    <string name="onboarding_p3_title">Keep private files safe</string>
+    <string name="onboarding_p3_body">Lock sensitive files in Safe Folder, protected by your fingerprint or device lock.</string>
+    <string name="allow_access_title">Allow Access</string>
+    <string name="allow_access_body">To manage your files, allow File Manager to access your storage.</string>
+    <string name="perm_storage_title">Storage Access</string>
+    <string name="perm_storage_sub">Manage files and folders</string>
+    <string name="perm_media_title">Photos &amp; Media</string>
+    <string name="perm_media_sub">View your media files</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_sub">Get important alerts</string>
+    <string name="perm_denied_hint">Turn on in Settings to manage files.</string>
+    <string name="allow_button">Allow</string>
+    <string name="not_now">Not Now</string>
+
+    <!-- Home -->
+    <string name="search_files_placeholder">Search files…</string>
+    <string name="used_suffix">used</string>
+    <string name="categories_images">Images</string>
+    <string name="categories_videos">Videos</string>
+    <string name="categories_documents">Documents</string>
+    <string name="categories_audio">Audio</string>
+    <string name="categories_downloads">Downloads</string>
+    <string name="categories_apps">Apps</string>
+    <string name="categories_favorites">Favorites</string>
+    <string name="categories_trash">Trash</string>
+    <string name="collections">Collections</string>
+    <string name="see_all">See all</string>
+    <string name="recent_files">Recent Files</string>
+    <string name="favorites">Favorites</string>
+    <string name="storage_locations">Storage Locations</string>
+    <string name="internal_storage">Internal Storage</string>
+    <string name="sd_card">SD Card</string>
+    <string name="limited_access_banner">Turn on All Files Access to manage all files.</string>
+    <string name="turn_on">Turn on</string>
+
+    <!-- Recent & Search -->
+    <string name="filter_all">All</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="earlier_this_week">Earlier this week</string>
+    <string name="earlier">Earlier</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="safe_folder">Safe Folder</string>
+    <string name="manage">Manage</string>
+    <string name="recent_empty_title">Nothing opened yet</string>
+    <string name="recent_empty_body">Files you open or change appear here.</string>
+
+    <string name="search_in_files">Search in Files…</string>
+    <string name="cancel">Cancel</string>
+    <string name="search_by_type">Search by Type</string>
+    <string name="search_history">Search History</string>
+    <string name="clear">Clear</string>
+    <string name="advanced_search">Advanced Search</string>
+    <string name="date_label">Date</string>
+    <string name="size_label">Size</string>
+    <string name="type_label">Type</string>
+    <string name="from_label">From</string>
+    <string name="to_label">To</string>
+    <string name="select_date">Select Date</string>
+    <string name="any_size">Any Size</string>
+    <string name="search_button">Search</string>
+    <string name="no_matches">No matches</string>
+    <string name="no_matches_body">Try a different name or remove a filter.</string>
+    <string name="clear_filters">Clear filters</string>
+
+    <!-- Files & Browser -->
+    <string name="storage_section">Storage</string>
+    <string name="add_cloud_location">Add cloud or other location</string>
+    <string name="new_folder">New Folder</string>
+    <string name="paste">Paste</string>
+    <string name="sort">Sort</string>
+    <string name="more">More</string>
+    <string name="empty_folder_title">This folder is empty</string>
+    <string name="empty_folder_body">Add files here or create a new folder.</string>
+    <string name="folder_error_title">Can\'t open this folder</string>
+    <string name="folder_error_body">Check that the storage is connected and try again.</string>
+    <string name="try_again">Try again</string>
+    <string name="limited_android_folder">Limited by Android</string>
+
+    <!-- Selection & More Options -->
+    <string name="share">Share</string>
+    <string name="move">Move</string>
+    <string name="delete">Delete</string>
+    <string name="more_options">More Options</string>
+    <string name="action_open">Open</string>
+    <string name="action_move_to">Move to</string>
+    <string name="action_copy_to">Copy to</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_compress">Compress</string>
+    <string name="action_details">Details</string>
+    <string name="action_wallpaper">Set as Wallpaper</string>
+    <string name="action_add_favorite">Add to Favorites</string>
+    <string name="action_remove_favorite">Remove from Favorites</string>
+    <string name="action_properties">Properties</string>
+    <string name="action_move_safe_folder">Move to Safe Folder</string>
+    <string name="action_extract">Extract</string>
+
+    <!-- Create Folder & Move to -->
+    <string name="create_folder">Create Folder</string>
+    <string name="done">Done</string>
+    <string name="location">Location</string>
+    <string name="move_to">Move to</string>
+    <string name="copy_to">Copy to</string>
+    <string name="choose_destination">Choose Destination</string>
+    <string name="copy">Copy</string>
+    <string name="folder_created">Folder created</string>
+
+    <!-- File Details & Storage -->
+    <string name="file_details">File Details</string>
+    <string name="storage_title">Storage</string>
+    <string name="manage_storage">Manage Storage</string>
+    <string name="file_properties">File Properties</string>
+    <string name="total_files">Total Files</string>
+    <string name="folders">Folders</string>
+    <string name="clean_up_space">Clean Up Space</string>
+    <string name="clean_up_sub">Free up space by removing junk files.</string>
+    <string name="modified">Modified</string>
+    <string name="dimensions">Dimensions</string>
+    <string name="duration">Duration</string>
+    <string name="mime_type">MIME type</string>
+    <string name="checksum">Checksum (SHA-256)</string>
+    <string name="permissions">Permissions</string>
+
+    <!-- Tools, Safe Folder, Trash, Settings, About -->
+    <string name="trash_title">Trash</string>
+    <string name="empty_action">Empty</string>
+    <string name="restore">Restore</string>
+    <string name="trash_empty_title">Trash is empty</string>
+    <string name="trash_empty_body">Deleted files are kept here for 30 days so you can restore them.</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_body">Tap More on a file and choose Add to Favorites.</string>
+    <string name="duplicates_title">Duplicates</string>
+    <string name="large_files_title">Large Files</string>
+    <string name="clean_up_title">Clean Up</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About</string>
+    <string name="open_source_licenses">Open Source Licenses</string>
+    <string name="files_stay_on_device">Files stay on this device.</string>
+    <string name="reset_settings">Reset Settings</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_selected">Selected</string>
+    <string name="cd_not_selected">Not selected</string>
+    <string name="cd_clear">Clear</string>
+
+    <!-- Plurals -->
+    <plurals name="item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <plurals name="selected_count">
+        <item quantity="one">%d Selected</item>
+        <item quantity="other">%d Selected</item>
+    </plurals>
+    <plurals name="result_count">
+        <item quantity="one">%d result</item>
+        <item quantity="other">%d results</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+
+    <!-- Notification Channels -->
+    <string name="channel_operations">File Operations</string>
+    <string name="channel_indexing">Search Indexing</string>
+    <string name="channel_reminders">Storage Reminders</string>
+</resources>
